@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusConnect</title>
+</head>
+<body>
+  <header>
+    <h1>CampusConnect</h1>
+    <p>College Student Portal</p>
+    <p>Your College. Your Community. One Connected Portal</p>
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./departments.html">Departments</a></li>
+        <li><a href="./faculty.html">Faculty</a></li>
+        <li><a href="./registration.html" aria-current="page">Registration</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Student Registration</h1>
+    <form action="/submit-form-endpoint" method="POST">
+
+      <fieldset>
+        <legend>Personal Information</legend>
+
+        <label for="full-name">Full Name</label>
+        <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" maxlength="30" minlength="5" required>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" required>
+
+        <p>Gender: </p>
+        <input type="radio" name="gender" id="gender-male" value="male" checked>
+        <label for="gender-male">Male</label>
+        <input type="radio" name="gender" id="gender-female" value="female">
+        <label for="gender-female">Female</label>
+
+      </fieldset>
+
+      <fieldset>
+        <legend>Contact Information</legend>
+        
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="abc@gmail.com" pattern="[a-zA-Z0-9@#$%.+-_]+@gmail.com" maxlength="30" required>
+        
+        <label for="phone">Phone</label>
+        <input type="tel" name="phone" id="phone" placeholder="000-0000-000" minlength="10" maxlength="10" pattern="[0-9]{10}" required>
+
+        <label for="address">Address</label>
+        <textarea name="address" id="address" rows="4" cols="50" maxlength="150"></textarea>
+
+      </fieldset>
+      
+      <fieldset>
+        <legend>Academic Information</legend>
+
+        <label for="student-id">Student Id</label>
+        <input type="text" id="student-id" name="student-id" maxlength="15" required>
+
+        <label for="department">Department</label>
+        <select name="department" id="department" required>
+          <option value="">Select</option>
+          <option value="CSE">Computer Science</option>
+          <option value="ME">Mechanical Engineering</option>
+          <option value="EE">Electrical Engineering</option>
+        </select>
+
+        <label for="admission-year">Admission Year</label>
+        <input type="number" id="admission-year" name="admission-year" min="2000" max="2099" step="1" value="2026" required>
+
+      </fieldset>
+      <fieldset>
+        <legend>Account Information</legend>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" minlength="8">
+        
+        <label for="confirm-password">Confirm Password</label>
+        <input type="password" id="confirm-password" name="confirm-password" minlength="8">
+
+      </fieldset>
+
+      <button type="submit">Register</button>
+
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2026 CampusConnect. All rights reserved.</p>
+    <nav>
+      <ul>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+        <li>Privacy</li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>
