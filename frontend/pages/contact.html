@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusConnect</title>
+</head>
+<body>
+  <header>
+    <h1>CampusConnect</h1>
+    <p>College Student Portal</p>
+    <p>Your College. Your Community. One Connected Portal</p>
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./departments.html">Departments</a></li>
+        <li><a href="./faculty.html">Faculty</a></li>
+        <li><a href="./registration.html">Registration</a></li>
+        <li><a href="./contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <article>
+        <h2>CampusConnect Contact Details</h2>
+        <address>
+          <strong>CampusConnect Admissions Office</strong><br>
+          Kausalganj, Bilaspur, Temra<br>
+          Uttar Pradesh, 244923<br><br>
+          
+          Email: <a href="mailto:contact@campusconnect.edu">contact@campusconnect.edu</a><br>
+          Phone: <a href="tel:+919998888777">9998888777</a>
+        </address>
+      </article>
+    </section>
+
+    <form action="contact-form-endpoint" method="POST">
+
+      <fieldset>
+        <legend>Contact Form</legend>
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" maxlength="40" required >
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" name="email" id="email" required>
+        </div>
+        <div>
+          <label for="subject">Subject</label>
+          <input type="text" name="subject" id="subject" required>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea name="message" id="message" rows="4" cols="30"></textarea>
+        </div>
+      </fieldset>
+
+      <button type="submit">Submit</button>
+
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2026 CampusConnect. All rights reserved.</p>
+    <nav>
+      <ul>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+        <li>Privacy</li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>
