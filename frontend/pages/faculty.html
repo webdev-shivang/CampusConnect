@@ -7,72 +7,91 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <header>
-    <h1>CampusConnect</h1>
-    <p>College Student Portal</p>
-    <p>Your College. Your Community. One Connected Portal</p>
-    <nav aria-label="Primary navigation">
-      <ul>
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="./about.html">About</a></li>
-        <li><a href="./departments.html">Departments</a></li>
-        <li><a href="./faculty.html" aria-current="page">Faculty</a></li>
-        <li><a href="./registration.html">Registration</a></li>
-        <li><a href="./contact.html">Contact</a></li>
-      </ul>
-    </nav>
+  <header class="site-header">
+    <div class="container">
+      <p class="site-header__brand">CampusConnect</p>
+      <p class="site-header__role">College Student Portal</p>
+      <p class="site-header__tagline">Your College. Your Community. One Connected Portal</p>
+      <nav aria-label="Primary navigation" class="site-nav">
+        <details class="nav-toggle">
+          <summary>Menu</summary>
+          <ul class="nav-list">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./departments.html">Departments</a></li>
+            <li><a href="./faculty.html" aria-current="page">Faculty</a></li>
+            <li><a href="./registration.html">Registration</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <h1>Faculty Directory</h1>
-    <section>
-      <article>
-        <img src="https://placehold.co/200x150" alt="Profile picture">
-        <h2>Name</h2>
-        <p>Designation</p>
-        <p>Department</p>
-        <p><a href="mailto:abc@gmail.com">Send Email</a></p>
-      </article>
-      <article>
-        <img src="https://placehold.co/200x150" alt="Profile picture">
-        <h2>Name</h2>
-        <p>Designation</p>
-        <p>Department</p>
-        <p><a href="mailto:abc@gmail.com">Send Email</a></p>
-      </article>
-      <article>
-        <img src="https://placehold.co/200x150" alt="Profile picture">
-        <h2>Name</h2>
-        <p>Designation</p>
-        <p>Department</p>
-        <p><a href="mailto:abc@gmail.com">Send Email</a></p>
-      </article>
-      <article>
-        <img src="https://placehold.co/200x150" alt="Profile picture">
-        <h2>Name</h2>
-        <p>Designation</p>
-        <p>Department</p>
-        <p><a href="mailto:abc@gmail.com">Send Email</a></p>
-      </article>
-      <article>
-        <img src="https://placehold.co/200x150" alt="Profile picture">
-        <h2>Name</h2>
-        <p>Designation</p>
-        <p>Department</p>
-        <p><a href="mailto:abc@gmail.com">Send Email</a></p>
-      </article>
-    </section>
+    <div class="container section">
+      <h1>Faculty Directory</h1>
+      <div class="card-grid">
+        <article class="card">
+          <img class="card__image" src="https://placehold.co/200x150" alt="Profile picture">
+          <div class="card__body">
+            <h2 class="card__title">Name</h2>
+            <p class="card__subtitle">Designation</p>
+            <p class="card__description">Department</p>
+            <p class="card__action"><a href="mailto:abc@gmail.com">Send Email</a></p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__image" src="https://placehold.co/200x150" alt="Profile picture">
+          <div class="card__body">
+            <h2 class="card__title">Name</h2>
+            <p class="card__subtitle">Designation</p>
+            <p class="card__description">Department</p>
+            <p class="card__action"><a href="mailto:abc@gmail.com">Send Email</a></p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__image" src="https://placehold.co/200x150" alt="Profile picture">
+          <div class="card__body">
+            <h2 class="card__title">Name</h2>
+            <p class="card__subtitle">Designation</p>
+            <p class="card__description">Department</p>
+            <p class="card__action"><a href="mailto:abc@gmail.com">Send Email</a></p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__image" src="https://placehold.co/200x150" alt="Profile picture">
+          <div class="card__body">
+            <h2 class="card__title">Name</h2>
+            <p class="card__subtitle">Designation</p>
+            <p class="card__description">Department</p>
+            <p class="card__action"><a href="mailto:abc@gmail.com">Send Email</a></p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__image" src="https://placehold.co/200x150" alt="Profile picture">
+          <div class="card__body">
+            <h2 class="card__title">Name</h2>
+            <p class="card__subtitle">Designation</p>
+            <p class="card__description">Department</p>
+            <p class="card__action"><a href="mailto:abc@gmail.com">Send Email</a></p>
+          </div>
+        </article>
+      </div>
+    </div>
   </main>
 
-  <footer>
-    <p>© 2026 CampusConnect. All rights reserved.</p>
-    <nav>
-      <ul>
-        <li><a href="./about.html">About</a></li>
-        <li><a href="./contact.html">Contact</a></li>
-        <li>Privacy</li>
-      </ul>
-    </nav>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 CampusConnect. All rights reserved.</p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <ul>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+          <li>Privacy</li>
+        </ul>
+      </nav>
+    </div>
   </footer>
 </body>
 </html>

@@ -7,60 +7,65 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <header>
-    <h1>CampusConnect</h1>
-    <p>College Student Portal</p>
-    <p>Your College. Your Community. One Connected Portal</p>
-    <nav aria-label="Primary navigation">
-      <ul>
-        <li><a href="../index.html" >Home</a></li>
-        <li><a href="about.html" aria-current="page">About</a></li>
-        <li><a href="./departments.html">Departments</a></li>
-        <li><a href="./faculty.html">Faculty</a></li>
-        <li><a href="./registration.html">Registration</a></li>
-        <li><a href="./contact.html">Contact</a></li>
-      </ul>
-    </nav>
+  <header class="site-header">
+    <div class="container">
+      <p class="site-header__brand">CampusConnect</p>
+      <p class="site-header__role">College Student Portal</p>
+      <p class="site-header__tagline">Your College. Your Community. One Connected Portal</p>
+      <nav aria-label="Primary navigation" class="site-nav">
+        <details class="nav-toggle">
+          <summary>Menu</summary>
+          <ul class="nav-list">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html" aria-current="page">About</a></li>
+            <li><a href="./departments.html">Departments</a></li>
+            <li><a href="./faculty.html">Faculty</a></li>
+            <li><a href="./registration.html">Registration</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
   </header>
-  <main>
 
-    <section>
-      <h1>
-        About CampusConnect
-      </h1>
-      <section id="introduction">
-        <p>
-          CampusConnect is the ultimate unified portal designed to exclusively for out college community. Built for students, faculty, and administration, it provides a centralized hub to access academic resources, manage departmental information, and stay up-to-date with campus events. Whether you are registering for a new semester or connecting with a professor, CampusConnect simplifies your academic journey.
-        </p>
-        <img src="https://placehold.co/700x300" alt="The image of college campus">
+  <main>
+    <div class="container section">
+      <section>
+        <h1>About CampusConnect</h1>
+        <section id="introduction">
+          <p>
+            CampusConnect is the ultimate unified portal designed to exclusively for out college community. Built for students, faculty, and administration, it provides a centralized hub to access academic resources, manage departmental information, and stay up-to-date with campus events. Whether you are registering for a new semester or connecting with a professor, CampusConnect simplifies your academic journey.
+          </p>
+          <img src="https://placehold.co/700x300" alt="The image of college campus">
+        </section>
+
+        <section id="what-we-provide">
+          <h2>What We Provide?</h2>
+          <h3>Student Services</h3>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cumque, aliquam corporis similique. Sit incidunt sunt delectus praesentium quibusdam culpa magnam.</p>
+          <h3>Faculty Information</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni, nostrum. Fuga temporibus corrupti doloribus voluptates explicabo.</p>
+          <h3>Academic Departments</h3>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsum quod, eligendi Tempore, tenetur.
+          </p>
+          <h3>Centralized Access</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Suscipit quas officia?</p>
+        </section>
       </section>
-      
-      <section id="what-we-provide">
-        
-        <h2>What We Provide?</h2>
-        <h3>Student Services</h3>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cumque, aliquam corporis similique. Sit incidunt sunt delectus praesentium quibusdam culpa magnam.</p>
-        <h3>Faculty Information</h3>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni, nostrum. Fuga temporibus corrupti doloribus voluptates explicabo.</p>
-        <h3>Academic Departments</h4>
-        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsum quod, eligendi Tempore, tenetur.
-        </p>
-        <h3>Centralized Access</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Suscipit quas officia?</p>
-      </section>
-      
-    </section>
+    </div>
   </main>
 
-  <footer>
-    <p>© 2026 CampusConnect. All rights reserved.</p>
-    <nav>
-      <ul>
-        <li><a href="./about.html">About</a></li>
-        <li><a href="./contact.html">Contact</a></li>
-        <li>Privacy</li>
-      </ul>
-    </nav>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 CampusConnect. All rights reserved.</p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <ul>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+          <li>Privacy</li>
+        </ul>
+      </nav>
+    </div>
   </footer>
 </body>
 </html>
