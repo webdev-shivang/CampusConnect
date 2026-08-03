@@ -7,59 +7,69 @@
   <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-  <header>
-    <h1>CampusConnect</h1>
-    <p>College Student Portal</p>
-    <p>Your College. Your Community. One Connected Portal</p>
-    <nav aria-label="Primary navigation">
-      <ul>
-        <li><a href="index.html" aria-current="page">Home</a></li>
-        <li><a href="pages/about.html">About</a></li>
-        <li><a href="pages/departments.html">Departments</a></li>
-        <li><a href="pages/faculty.html">Faculty</a></li>
-        <li><a href="pages/registration.html">Registration</a></li>
-        <li><a href="pages/contact.html">Contact</a></li>
-      </ul>
-    </nav>
+  <header class="site-header">
+    <div class="container">
+      <p class="site-header__brand">CampusConnect</p>
+      <p class="site-header__role">College Student Portal</p>
+      <p class="site-header__tagline">Your College. Your Community. One Connected Portal</p>
+      <nav aria-label="Primary navigation" class="site-nav">
+        <details class="nav-toggle">
+          <summary>Menu</summary>
+          <ul class="nav-list">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="pages/about.html">About</a></li>
+            <li><a href="pages/departments.html">Departments</a></li>
+            <li><a href="pages/faculty.html">Faculty</a></li>
+            <li><a href="pages/registration.html">Registration</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
   </header>
-  
+
   <main>
-    <section>
-      <h1>Welcome to CampusConnect</h1>
-      <p>One place for students, faculty,departments, and campus information.</p>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__heading">Welcome to CampusConnect</h1>
+          <p class="hero__text">One place for students, faculty,departments, and campus information.</p>
+          <h2 class="visually-hidden">Get Started</h2>
+          <div class="hero__cta">
+            <a class="btn btn-primary" href="pages/departments.html">Explore Departments</a>
+            <a class="btn btn-secondary" href="pages/registration.html">Student Registration</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img src="https://placehold.co/1200x500" alt="Placeholder illustration representing the CampusConnect student portal">
+        </div>
+      </div>
     </section>
-    
-    <section>
-      <h2>Get Started</h2>
-        <ul>
-          <li><a href="pages/departments.html">Explore Departments</a></li>
-          <li><a href="pages/registration.html">Student Registration</a></li>
-        </ul>
-      
-    </section>
-    
-    <img src="https://placehold.co/1200x500" alt="Placeholder illustration representing the CampusConnect student portal">
 
     <section>
-      <h2>Ready to explore CampusConnect</h2>
-      <p>Explore our academic departments, meet dedicated faculty members, or start your student registration today.</p>
-      <ul>
-        <li><a href="pages/departments.html">Explore Departments</a></li>
-        <li><a href="pages/registration.html">Register as a Student</a></li>
-        <li><a href="pages/contact.html">Contact Us</a></li>
-      </ul>
+      <div class="container section">
+        <h2>Ready to explore CampusConnect</h2>
+        <p>Explore our academic departments, meet dedicated faculty members, or start your student registration today.</p>
+        <ul>
+          <li><a href="pages/departments.html">Explore Departments</a></li>
+          <li><a href="pages/registration.html">Register as a Student</a></li>
+          <li><a href="pages/contact.html">Contact Us</a></li>
+        </ul>
+      </div>
     </section>
   </main>
-  
-  <footer>
-    <p>© 2026 CampusConnect. All rights reserved.</p>
-    <nav>
-      <ul>
-        <li><a href="pages/about.html">About</a></li>
-        <li><a href="pages/contact.html">Contact</a></li>
-        <li>Privacy</li>
-      </ul>
-    </nav>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 CampusConnect. All rights reserved.</p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <ul>
+          <li><a href="pages/about.html">About</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+          <li>Privacy</li>
+        </ul>
+      </nav>
+    </div>
   </footer>
 </body>
 </html>
