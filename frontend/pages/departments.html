@@ -12,18 +12,33 @@
       <p class="site-header__brand">CampusConnect</p>
       <p class="site-header__role">College Student Portal</p>
       <p class="site-header__tagline">Your College. Your Community. One Connected Portal</p>
-      <nav aria-label="Primary navigation" class="site-nav">
-        <details class="nav-toggle">
-          <summary>Menu</summary>
-          <ul class="nav-list">
-            <li><a href="../index.html">Home</a></li>
-            <li><a href="./about.html">About</a></li>
-            <li><a href="./departments.html" aria-current="page">Departments</a></li>
-            <li><a href="./faculty.html">Faculty</a></li>
-            <li><a href="./registration.html">Registration</a></li>
-            <li><a href="./contact.html">Contact</a></li>
-          </ul>
-        </details>
+      <nav class="site-nav" aria-label="Primary navigation">
+
+        <button
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          aria-label="Open navigation">
+
+          <span></span>
+          <span></span>
+          <span></span>
+
+        </button>
+
+        <ul
+          id="primary-navigation"
+          class="nav-list">
+
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./departments.html">Departments</a></li>
+          <li><a href="./faculty.html">Faculty</a></li>
+          <li><a href="./registration.html">Registration</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+
+        </ul>
+
       </nav>
     </div>
   </header>
@@ -80,5 +95,6 @@
       </nav>
     </div>
   </footer>
+  <script src="../js/navigation.js"></script>
 </body>
 </html>
