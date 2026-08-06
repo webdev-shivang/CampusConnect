@@ -1,0 +1,12 @@
+/* ==================================================
+   DEPARTMENTS PAGE — TABLE COLUMN EMPHASIS
+================================================== */
+
+.data-table td:first-child {
+  font-weight: 600;
+}
+
+.data-table td:nth-child(2) {
+  color: var(--clr-primary);
+  font-weight: 700;
+}

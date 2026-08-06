@@ -1,0 +1,22 @@
+/* ==================================================
+   SECTION SPACING
+================================================== */
+
+.section {
+  padding-block: clamp(3rem, 6vw, 6rem);
+}
+
+/* Bare <section> tags used without a component
+   class still get baseline spacing between them */
+
+section {
+  margin-bottom: var(--space-4);
+}
+
+/* ==================================================
+   MAIN CONTENT AREA
+================================================== */
+
+main {
+  min-height: 70vh;
+}

@@ -1,0 +1,146 @@
+/* ==================================================
+   DESIGN TOKENS
+   Single source of truth for all reusable values.
+   No selectors belong in this file.
+================================================== */
+
+:root {
+
+  /* ==================================================
+     COLOR — BRAND
+  ================================================== */
+  --clr-primary: #1E3A8A;
+  --clr-primary-dark: #172554;
+  --clr-secondary: #0F172A;
+  --clr-accent: #2563EB;
+
+  /* ==================================================
+     COLOR — SURFACE
+  ================================================== */
+  --clr-bg: #F8FAFC;
+  --clr-surface: #FFFFFF;
+  --clr-white: #FFFFFF;
+
+  /* ==================================================
+     COLOR — TEXT
+  ================================================== */
+  --clr-text: #0F172A;
+  --clr-text-light: #475569;
+  --clr-placeholder: #94A3B8;
+
+  /* ==================================================
+     COLOR — BORDER
+  ================================================== */
+  --clr-border: #E2E8F0;
+  --clr-border-valid: #CBD5E1;
+
+  /* ==================================================
+     COLOR — STATE
+  ================================================== */
+  --clr-success: #16A34A;
+  --clr-warning: #D97706;
+  --clr-danger: #DC2626;
+
+  /* ==================================================
+     COLOR — COMPONENT-SPECIFIC SURFACES
+     (table stripes, hover states, scrollbar track)
+  ================================================== */
+  --clr-table-stripe: #F8FAFC;
+  --clr-table-hover: #EAF2FF;
+  --clr-scrollbar-track: #E2E8F0;
+
+  /* ==================================================
+     TYPOGRAPHY
+  ================================================== */
+  --font-body: Inter, system-ui, sans-serif;
+
+  --fs-900: clamp(2.6rem, 5vw, 4rem);
+  --fs-800: clamp(2rem, 4vw, 3rem);
+  --fs-700: 2rem;
+  --fs-600: 1.5rem;
+  --fs-500: 1.25rem;
+  --fs-400: 1rem;
+  --fs-300: .95rem;
+
+  --line-height-base: 1.7;
+  --line-height-heading: 1.2;
+
+  /* ==================================================
+     SPACING SCALE
+  ================================================== */
+  --space-1: .5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4rem;
+  --space-7: 5rem;
+
+  /* ==================================================
+     RADIUS SCALE
+  ================================================== */
+  --radius-sm: .35rem;
+  --radius-md: .75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-pill: 999px;
+
+  /* ==================================================
+     BORDER WIDTH SCALE
+  ================================================== */
+  --border-width-sm: 1px;
+  --border-width-md: 2px;
+  --border-width-lg: 4px;
+
+  /* ==================================================
+     SHADOW SCALE
+  ================================================== */
+  --shadow-sm: 0 2px 6px rgba(15, 23, 42, .06);
+  --shadow-md: 0 8px 25px rgba(15, 23, 42, .08);
+  --shadow-lg: 0 18px 50px rgba(15, 23, 42, .12);
+
+  /* ==================================================
+     CONTAINER
+  ================================================== */
+  --container: 1200px;
+
+  /* ==================================================
+     TRANSITION / DURATION / EASING
+  ================================================== */
+  --easing-base: ease;
+
+  --duration-fast: 200ms;
+  --duration-base: 300ms;
+  --duration-slow: 400ms;
+  --duration-slower: 450ms;
+
+  /* Kept for backward-compatible shorthand usage */
+  --transition: var(--duration-base) var(--easing-base);
+
+  /* ==================================================
+     Z-INDEX SCALE
+  ================================================== */
+  --z-base: 1;
+  --z-dropdown: 10;
+  --z-sticky-header: 1000;
+
+  /* ==================================================
+     OPACITY SCALE
+  ================================================== */
+  --opacity-disabled: .6;
+
+  /* ==================================================
+     BREAKPOINT REFERENCE
+     Documentation only — vanilla CSS custom properties
+     cannot be interpolated into @media conditions.
+     Media queries below use these literal values;
+     keep them in sync manually until a build step
+     (PostCSS custom-media, Sass) is introduced.
+  ================================================== */
+  --bp-sm: 576px;
+  --bp-md: 768px;
+  --bp-lg: 992px;
+  --bp-xl: 1200px;
+  --bp-xxl: 1400px;
+
+}

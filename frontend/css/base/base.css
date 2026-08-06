@@ -1,0 +1,58 @@
+/* ==================================================
+   GLOBAL DEFAULTS
+================================================== */
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--fs-400);
+  line-height: var(--line-height-base);
+  color: var(--clr-text);
+  background: var(--clr-bg);
+}
+
+/* ==================================================
+   TEXT SELECTION
+================================================== */
+
+::selection {
+  background: var(--clr-primary);
+  color: var(--clr-white);
+}
+
+/* ==================================================
+   SCROLLBAR
+================================================== */
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--clr-primary) var(--clr-scrollbar-track);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--clr-scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--clr-primary);
+  border-radius: var(--radius-pill);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--clr-primary-dark);
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 576px) {
+
+  body {
+    font-size: var(--fs-300);
+  }
+
+}

@@ -1,0 +1,28 @@
+/* ==================================================
+   FOCUS VISIBILITY
+   Global fallback. Components define their own
+   focus-visible rules where a different offset/
+   radius is needed.
+================================================== */
+
+:focus-visible {
+  outline: 3px solid var(--clr-accent);
+  outline-offset: 4px;
+}
+
+/* ==================================================
+   REDUCED MOTION
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+}

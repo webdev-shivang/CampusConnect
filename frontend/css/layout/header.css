@@ -1,0 +1,73 @@
+/* ==================================================
+   SITE HEADER
+================================================== */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky-header);
+
+  background: rgba(255, 255, 255, .95);
+  backdrop-filter: blur(12px);
+
+  border-bottom: var(--border-width-sm) solid var(--clr-border);
+  box-shadow: 0 2px 12px rgba(15, 23, 42, .05);
+}
+
+.site-header .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 1.25rem 0;
+}
+
+/* ==================================================
+   BRANDING
+================================================== */
+
+.site-header__brand {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--clr-primary);
+  margin-bottom: .2rem;
+}
+
+.site-header__role {
+  font-size: var(--fs-300);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--clr-text-light);
+  margin-bottom: .35rem;
+}
+
+.site-header__tagline {
+  text-align: center;
+  max-width: 650px;
+  margin-bottom: var(--space-3);
+  color: var(--clr-text-light);
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 768px) {
+
+  .site-header .container {
+    align-items: stretch;
+  }
+
+}
+
+/* ==================================================
+   RESPONSIVE — DESKTOP
+================================================== */
+
+@media (min-width: 769px) {
+
+  .site-header .container {
+    padding: 1.5rem 0;
+  }
+
+}

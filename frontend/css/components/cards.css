@@ -1,0 +1,103 @@
+/* ==================================================
+   CARD GRID
+================================================== */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+/* ==================================================
+   CARD
+================================================== */
+
+.card {
+  background: var(--clr-surface);
+  border: var(--border-width-sm) solid var(--clr-border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform var(--duration-slower) var(--easing-base),
+    box-shadow var(--duration-slower) var(--easing-base),
+    border-color var(--duration-slower) var(--easing-base);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(37, 99, 235, .25);
+}
+
+.card:focus-within {
+  outline: 3px solid var(--clr-accent);
+  outline-offset: 4px;
+}
+
+/* ==================================================
+   CARD IMAGE
+================================================== */
+
+.card__image {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  transition: transform var(--duration-slower) var(--easing-base);
+}
+
+.card:hover .card__image {
+  transform: scale(1.05);
+}
+
+/* ==================================================
+   CARD BODY
+================================================== */
+
+.card__body {
+  padding: var(--space-3);
+}
+
+.card__title {
+  font-size: 1.35rem;
+  color: var(--clr-secondary);
+  margin-bottom: .35rem;
+}
+
+.card__subtitle {
+  color: var(--clr-primary);
+  font-weight: 600;
+  margin-bottom: var(--space-2);
+}
+
+.card__description {
+  color: var(--clr-text-light);
+  margin-bottom: var(--space-3);
+}
+
+/* ==================================================
+   CARD ACTION
+================================================== */
+
+.card__action {
+  margin-top: auto;
+}
+
+.card__action a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--clr-primary);
+  font-weight: 600;
+}
+
+.card__action a::after {
+  content: "→";
+  transition: transform var(--duration-fast) var(--easing-base);
+}
+
+.card__action a:hover::after {
+  transform: translateX(5px);
+}

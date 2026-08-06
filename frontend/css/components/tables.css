@@ -1,0 +1,114 @@
+/* ==================================================
+   TABLE SCROLL WRAPPER
+================================================== */
+
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: var(--space-4);
+
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  background: var(--clr-surface);
+}
+
+.table-scroll::-webkit-scrollbar {
+  height: 10px;
+}
+
+.table-scroll::-webkit-scrollbar-track {
+  background: #EDF2F7;
+}
+
+.table-scroll::-webkit-scrollbar-thumb {
+  background: var(--clr-primary);
+  border-radius: var(--radius-pill);
+}
+
+.table-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--clr-primary-dark);
+}
+
+/* ==================================================
+   TABLE
+================================================== */
+
+.data-table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+  background: var(--clr-surface);
+}
+
+/* ==================================================
+   TABLE HEADER
+================================================== */
+
+.data-table thead {
+  background: var(--clr-primary);
+  color: var(--clr-white);
+}
+
+.data-table th {
+  padding: 1.2rem;
+  text-align: left;
+  font-size: var(--fs-300);
+  font-weight: 700;
+  letter-spacing: .03em;
+  white-space: nowrap;
+}
+
+.data-table thead tr th:first-child {
+  border-top-left-radius: var(--radius-lg);
+}
+
+.data-table thead tr th:last-child {
+  border-top-right-radius: var(--radius-lg);
+}
+
+/* ==================================================
+   TABLE BODY
+================================================== */
+
+.data-table td {
+  padding: 1.2rem;
+  border-bottom: var(--border-width-sm) solid var(--clr-border);
+  vertical-align: middle;
+  color: var(--clr-text);
+}
+
+.data-table tbody tr {
+  transition:
+    background-color var(--duration-fast) var(--easing-base),
+    transform var(--duration-fast) var(--easing-base);
+}
+
+.data-table tbody tr:nth-child(even) {
+  background: var(--clr-table-stripe);
+}
+
+.data-table tbody tr:hover {
+  background: var(--clr-table-hover);
+}
+
+/* ==================================================
+   TABLE IMAGES
+================================================== */
+
+.data-table__image {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+
+  border-radius: 12px;
+  border: var(--border-width-md) solid var(--clr-border);
+
+  transition:
+    transform var(--duration-base) var(--easing-base),
+    box-shadow var(--duration-base) var(--easing-base);
+}
+
+.data-table__image:hover {
+  transform: scale(1.08);
+  box-shadow: var(--shadow-md);
+}

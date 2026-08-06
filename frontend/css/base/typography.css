@@ -1,0 +1,90 @@
+/* ==================================================
+   HEADINGS
+================================================== */
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: var(--line-height-heading);
+  color: var(--clr-secondary);
+  font-weight: 700;
+}
+
+h1 {
+  font-size: var(--fs-900);
+  margin-bottom: var(--space-2);
+}
+
+h2 {
+  font-size: var(--fs-700);
+  margin-bottom: var(--space-2);
+}
+
+h3 {
+  font-size: var(--fs-600);
+  margin-bottom: calc(var(--space-2) * .75);
+}
+
+/* ==================================================
+   BODY TEXT
+================================================== */
+
+p {
+  color: var(--clr-text-light);
+  margin-bottom: var(--space-2);
+  max-width: 70ch;
+}
+
+/* ==================================================
+   CONTENT LISTS
+================================================== */
+
+main ul {
+  padding-left: 1.25rem;
+}
+
+main li {
+  margin-bottom: .5rem;
+}
+
+/* ==================================================
+   INLINE LINKS
+================================================== */
+
+a {
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--clr-primary);
+}
+
+main a {
+  color: var(--clr-primary);
+  font-weight: 500;
+}
+
+main a:hover {
+  color: var(--clr-primary-dark);
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 576px) {
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+  }
+
+  h3 {
+    font-size: 1.3rem;
+  }
+
+}

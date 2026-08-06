@@ -1,0 +1,93 @@
+/* ==================================================
+   SITE FOOTER
+================================================== */
+
+.site-footer {
+  margin-top: var(--space-7);
+
+  background: var(--clr-secondary);
+  color: #CBD5E1;
+
+  border-top: var(--border-width-lg) solid var(--clr-primary);
+}
+
+.site-footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4) 0;
+  flex-wrap: wrap;
+}
+
+.site-footer p {
+  margin: 0;
+  color: #CBD5E1;
+  font-size: var(--fs-300);
+}
+
+/* ==================================================
+   FOOTER NAVIGATION
+================================================== */
+
+.footer-nav ul {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-nav a {
+  position: relative;
+  color: var(--clr-border);
+  font-weight: 500;
+  transition: color var(--duration-base) var(--easing-base);
+}
+
+.footer-nav a:hover {
+  color: var(--clr-white);
+}
+
+.footer-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+
+  width: 0;
+  height: 2px;
+  background: var(--clr-white);
+
+  transition: width var(--duration-base) var(--easing-base);
+}
+
+.footer-nav a:hover::after {
+  width: 100%;
+}
+
+.footer-nav li:last-child {
+  color: var(--clr-placeholder);
+}
+
+.footer-nav a:focus-visible {
+  outline: 3px solid var(--clr-accent);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 768px) {
+
+  .site-footer .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-nav ul {
+    justify-content: center;
+  }
+
+}

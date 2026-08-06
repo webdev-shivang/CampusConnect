@@ -1,0 +1,167 @@
+/* ==================================================
+   FORM — LAYOUT
+================================================== */
+
+.form {
+  max-width: 900px;
+  margin: var(--space-5) auto 0;
+  display: grid;
+  gap: var(--space-4);
+}
+
+/* ==================================================
+   FIELDSET
+================================================== */
+
+.form fieldset {
+  border: var(--border-width-sm) solid var(--clr-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  background: var(--clr-surface);
+  box-shadow: var(--shadow-sm);
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3);
+}
+
+.form legend {
+  padding: 0 .75rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--clr-primary);
+}
+
+/* ==================================================
+   FORM FIELD
+================================================== */
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: .55rem;
+}
+
+.form-field label {
+  font-weight: 600;
+  color: var(--clr-secondary);
+}
+
+/* ==================================================
+   INPUTS
+================================================== */
+
+.form input,
+.form textarea,
+.form select {
+  width: 100%;
+  padding: .9rem 1rem;
+
+  border: var(--border-width-sm) solid var(--clr-border);
+  border-radius: var(--radius-md);
+
+  background: var(--clr-white);
+  color: var(--clr-text);
+
+  transition:
+    border-color var(--duration-fast) var(--easing-base),
+    box-shadow var(--duration-fast) var(--easing-base),
+    background-color var(--duration-fast) var(--easing-base);
+}
+
+.form textarea {
+  resize: vertical;
+  min-height: 140px;
+  grid-column: 1 / -1;
+}
+
+.form select {
+  cursor: pointer;
+}
+
+.form input::placeholder,
+.form textarea::placeholder {
+  color: var(--clr-placeholder);
+}
+
+/* ==================================================
+   STATES
+================================================== */
+
+.form input:focus,
+.form textarea:focus,
+.form select:focus {
+  outline: none;
+  border-color: var(--clr-primary);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, .12);
+}
+
+.form input:valid,
+.form textarea:valid,
+.form select:valid {
+  border-color: var(--clr-border-valid);
+}
+
+.form input:invalid:focus,
+.form textarea:invalid:focus,
+.form select:invalid:focus {
+  border-color: var(--clr-danger);
+}
+
+/* ==================================================
+   RADIO GROUP
+================================================== */
+
+.form-radio-group {
+  grid-column: 1 / -1;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+.form-radio-group p {
+  font-weight: 600;
+  margin: 0;
+}
+
+.form-radio-option {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.form-radio-option input {
+  accent-color: var(--clr-primary);
+}
+
+/* ==================================================
+   SUBMIT BUTTON
+================================================== */
+
+.form .btn {
+  justify-self: start;
+  margin-top: .5rem;
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 768px) {
+
+  .form fieldset {
+    grid-template-columns: 1fr;
+  }
+
+  .form .btn {
+    width: 100%;
+  }
+
+  .form-radio-group {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+}
