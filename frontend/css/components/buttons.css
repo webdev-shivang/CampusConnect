@@ -1,0 +1,126 @@
+/* ==================================================
+   BUTTON — BASE
+================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+
+  min-height: 52px;
+  padding: .9rem 1.75rem;
+
+  border: none;
+  border-radius: var(--radius-pill);
+
+  font-size: var(--fs-400);
+  font-weight: 600;
+  line-height: 1;
+
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+
+  transition:
+    background-color var(--duration-base) var(--easing-base),
+    color var(--duration-base) var(--easing-base),
+    transform var(--duration-fast) var(--easing-base),
+    box-shadow var(--duration-base) var(--easing-base);
+}
+
+/* ==================================================
+   VARIANTS
+================================================== */
+
+.btn-primary {
+  background: var(--clr-primary);
+  color: var(--clr-white);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-primary:hover {
+  background: var(--clr-primary-dark);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-secondary {
+  background: var(--clr-white);
+  color: var(--clr-primary);
+  border: var(--border-width-md) solid var(--clr-primary);
+}
+
+.btn-secondary:hover {
+  background: var(--clr-primary);
+  color: var(--clr-white);
+  transform: translateY(-3px);
+}
+
+.btn-secondary:active {
+  transform: translateY(0);
+}
+
+/* ==================================================
+   STATES
+================================================== */
+
+.btn:focus-visible {
+  outline: 3px solid var(--clr-accent);
+  outline-offset: 4px;
+}
+
+.btn:disabled {
+  opacity: var(--opacity-disabled);
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* ==================================================
+   SIZE MODIFIERS
+================================================== */
+
+.btn-block {
+  width: 100%;
+}
+
+.btn-small {
+  min-height: 42px;
+  padding: .65rem 1.25rem;
+  font-size: var(--fs-300);
+}
+
+.btn-large {
+  min-height: 60px;
+  padding: 1rem 2.2rem;
+  font-size: 1.1rem;
+}
+
+/* ==================================================
+   ICON SUPPORT
+================================================== */
+
+.btn svg,
+.btn img {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 576px) {
+
+  .btn {
+    width: 100%;
+  }
+
+}

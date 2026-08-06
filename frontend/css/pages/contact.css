@@ -1,0 +1,19 @@
+/* ==================================================
+   CONTACT PAGE — ADDRESS BLOCK
+================================================== */
+
+address {
+  background: var(--clr-surface);
+  border: var(--border-width-sm) solid var(--clr-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-sm);
+
+  font-style: normal;
+  line-height: 1.8;
+}
+
+address strong {
+  color: var(--clr-secondary);
+  font-size: 1.2rem;
+}

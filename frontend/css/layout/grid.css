@@ -1,0 +1,22 @@
+/* ==================================================
+   CONTAINER
+   Core layout primitive used across header, main
+   sections, and footer.
+================================================== */
+
+.container {
+  width: min(100% - 2rem, var(--container));
+  margin-inline: auto;
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 576px) {
+
+  .container {
+    width: min(100% - 1.5rem, var(--container));
+  }
+
+}

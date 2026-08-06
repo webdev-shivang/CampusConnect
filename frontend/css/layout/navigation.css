@@ -1,0 +1,132 @@
+/* ==================================================
+   NAVIGATION
+================================================== */
+
+.site-nav {
+  position: relative;
+  width: 100%;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.nav-list a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: .75rem 1.25rem;
+  border-radius: var(--radius-pill);
+
+  color: var(--clr-secondary);
+  font-weight: 600;
+
+  transition: all var(--duration-base) var(--easing-base);
+}
+
+.nav-list a:hover {
+  background: var(--clr-primary);
+  color: var(--clr-white);
+  transform: translateY(-2px);
+}
+
+.nav-list a[aria-current="page"] {
+  background: var(--clr-primary);
+  color: var(--clr-white);
+  box-shadow: var(--shadow-sm);
+}
+
+.nav-list a:focus-visible {
+  outline: 3px solid var(--clr-accent);
+  outline-offset: 4px;
+}
+
+/* ==================================================
+   HAMBURGER TOGGLE
+================================================== */
+
+.nav-toggle {
+  display: none;
+
+  width: 48px;
+  height: 48px;
+
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 26px;
+  height: 3px;
+  margin: 5px auto;
+
+  background: var(--clr-primary);
+  border-radius: var(--radius-pill);
+
+  transition: var(--duration-base) var(--easing-base);
+}
+
+.nav-toggle.active span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+
+.nav-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 768px) {
+
+  .nav-toggle {
+    display: block;
+    margin-left: auto;
+  }
+
+  .nav-list {
+    position: absolute;
+    top: 70px;
+    right: 0;
+
+    width: 260px;
+    padding: 1rem;
+
+    background: var(--clr-white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-15px);
+    transition: var(--duration-base) var(--easing-base);
+  }
+
+  .nav-list.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-list a {
+    width: 100%;
+    text-align: center;
+  }
+
+}
