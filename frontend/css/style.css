@@ -28,9 +28,9 @@
 @import url("./components/forms.css");
 
 /* PAGES */
-@import url("./pages/home.css");
+/* @import url("./pages/home.css"); */
 @import url("./pages/about.css");
 @import url("./pages/contact.css");
 @import url("./pages/departments.css");
-@import url("./pages/faculty.css");
-@import url("./pages/registration.css");
+/* @import url("./pages/faculty.css"); */
+/* @import url("./pages/registration.css"); */
